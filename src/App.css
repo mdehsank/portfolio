@@ -1,0 +1,52 @@
+
+ .navbar{
+  background-color: rgb(179, 110, 110);
+  color: aqua !important;
+ }
+.main-box{
+  width: 500px;
+  margin: 8rem auto !important;
+  background-color: rgba(0, 255, 255, 0.284);
+}
+
+@media (max-width: 992px) {
+  .image img {
+    height: 350px;
+  }
+}
+
+@media (max-width: 576px) {
+  .image img {
+    height: 200px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .style {
+    height: 350px;
+    width: 350px;
+    padding: 150px;
+    margin: 200px;
+    margin-top: 500px;
+    left: 500px;
+    background-color: blue;
+  }
+}
+
+
+.style:hover{
+  background-color: antiquewhite;
+}
+
+
+.submit{
+  background-color: aqua;
+}
+body {
+  background-color: white; /* default color */
+  transition: background-color 0.5s ease; /* smooth color change */
+}
+
+body.yellowgreen-bg {
+  background-color: yellowgreen;
+}
